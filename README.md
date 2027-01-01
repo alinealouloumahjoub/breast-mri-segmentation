@@ -84,7 +84,7 @@ Dice is between 0 and 1. We give it on all the images, and on the images with a 
 
 We chose the U-Net on the validation, before the test
 
-Extra experiments, validation only. We did not use the test for them, so we do not know their test score
+Extra experiments, validation only.
 
 | Model | Validation, all | Validation, with lesion |
 |---|---|---|
