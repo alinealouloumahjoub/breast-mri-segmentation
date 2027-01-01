@@ -3,3 +3,11 @@ pandas
 pillow
 scipy
 SimpleITK
+torch
+opencv-python-headless
+albumentations==2.0.8
+matplotlib
+ipykernel
+streamlit
+segmentation-models-pytorch
+nibabel

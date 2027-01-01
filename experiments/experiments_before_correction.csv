@@ -1,0 +1,4 @@
+model,start,input,augmentation,loss,optimizer,learning_rate,batch_size,seed,epochs,best_epoch,val_loss,val Dice,test Dice,val Dice with lesion,test Dice with lesion,val IoU,test IoU,val Precision,test Precision,val Recall,test Recall
+U-Net,random weights,"320 x 256, 3 channels","flip, rotation, zoom, brightness",BCE + Dice,"AdamW, weight decay 1e-4",1e-3,16,42,28,20,0.233,0.792,0.499,0.714,0.58,0.735,0.423,0.814,0.538,0.864,0.691
+U-Net++,random weights,"320 x 256, 3 channels","flip, rotation, zoom, brightness",BCE + Dice,"AdamW, weight decay 1e-4",1e-3,16,42,23,15,0.206,0.819,0.576,0.719,0.591,0.769,0.523,0.825,0.611,0.877,0.697
+U-Net + ResNet34,encoder trained on ImageNet,"320 x 256, 3 channels","flip, rotation, zoom, brightness",BCE + Dice,"AdamW, weight decay 1e-4","1e-3, then 1e-5 (layer4) and 1e-4",16,42,25,17,0.282,0.741,0.462,0.534,0.194,0.698,0.429,0.792,0.581,0.737,0.442
